@@ -1,0 +1,110 @@
+/* 1. Universal Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(255, 249, 196, 0.4) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(220, 239, 250, 0.4) 0%, transparent 40%);
+    background-attachment: fixed;
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+}
+
+/* 2. Landing Card (Glassmorphism Effect) */
+#landing {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 2rem;
+    max-width: 750px;
+    margin: auto;
+    transition: transform 0.3s ease;
+}
+
+#landing:hover {
+    transform: translateY(-5px); /* Subtle lift on hover */
+}
+
+/* 3. Typography Styles */
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+p {
+    strong, b {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700 !important;
+    color: #000; /* Mas dark ng konti para lalong lumitaw */
+}
+
+}
+
+/* 4. Profile Image (Centered & Resized) */
+#profile {
+    height: 220px;
+    width: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin: 0 auto 1.5rem auto; 
+    display: block;
+}
+
+/* 5. Custom Button Style */
+.btn-dark.rounded-pill {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-dark.rounded-pill:hover {
+    background-color: #FBC02D !important; 
+    color: #333 !important;
+    border-color: #FBC02D;
+}
+
+/* 6. Footer Styles */
+footer {
+    background-color: #FFF9C4; 
+    border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+footer i {
+    font-size: 1.6rem;
+    color: #333;
+    transition: 0.3s ease;
+}
+
+footer i:hover {
+    color: #FBC02D; 
+    transform: scale(1.2);
+}
+
+/* Dagdag mo ito sa pinakababa ng index.css mo */
+
+@media (max-width: 576px) {
+    #landing {
+        padding: 30px 20px; /* Bawasan ang padding sa mobile */
+        width: 95%; /* Para hindi dikit sa gilid ng phone screen */
+    }
+
+    #profile {
+        height: 150px; /* Mas maliit na image sa mobile */
+        width: 150px;
+    }
+
+    h1 {
+        font-size: 1.8rem; /* Paliitin ang text para hindi occupy ang buong screen */
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+}
